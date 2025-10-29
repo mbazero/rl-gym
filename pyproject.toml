@@ -1,0 +1,22 @@
+[project]
+name = "rl-gym"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Michael Adams", email = "madams2419@gmail.com" }]
+requires-python = ">=3.13"
+dependencies = ["gymnasium[classic-control]>=1.2.1"]
+
+[project.scripts]
+rl-gym = "rl_gym:main"
+cartpole = "rl_gym.cartpole:main"
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.pyright]
+include = ["src"]
+typeCheckingMode = "basic"
+venvPath = "."
+venv = ".venv"
